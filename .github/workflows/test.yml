@@ -34,12 +34,15 @@ jobs:
       - name: Setup database
         run: |
           mysql -uroot -proot -e 'CREATE DATABASE IF NOT EXISTS `freescout-test`;'
-          mysql -uroot -proot -e "CREATE USER 'freescout-test'@'localhost' IDENTIFIED WITH mysql_native_password BY 'freescout-test';"
+          mysql -uroot -proot -e "CREATE USER 'freescout-test'@'localhost' IDENTIFIED BY 'freescout-test';"
           mysql -uroot -proot -e "GRANT ALL ON \`freescout-test\`.* TO 'freescout-test'@'localhost';"
           mysql -uroot -proot -e 'FLUSH PRIVILEGES;'
 
       - name: Install composer dependencies
-        run: composer install --ignore-platform-reqs --no-interaction
+        run: |
+          # The distribution includes a vendor tree that differs from composer.lock.
+          rm -rf vendor
+          composer install --ignore-platform-reqs --no-interaction
 
       - name: Migrate and seed the database
         run: |
