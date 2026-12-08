@@ -1,5 +1,14 @@
-Pull requests should be sent to the `master` branch: https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#github-workflow
+<!-- For changes to FreeScout itself, follow the upstream Development Guide and target master. -->
+<!-- https://github.com/freescout-help-desk/freescout/wiki/Development-Guide#github-workflow -->
 
-Also one commit is preferable to several commits - it's easier to read and analize single commit.
+## Summary
 
-Now you can delete this text and type the description of your pull request...
+<!-- Explain what changed and why. -->
+
+## Related issue
+
+<!-- Add Closes #123 if this PR resolves an issue. -->
+
+## Testing
+
+<!-- List the checks you ran, their results, and any manual steps a reviewer can follow. -->
