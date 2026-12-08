@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - master
+      - dist
+  pull_request:
+    branches:
+      - master
+      - dist
   workflow_dispatch:
 
 jobs:
@@ -44,7 +49,10 @@ jobs:
           extensions: pgsql, mbstring, xml, imap, zip, gd, curl, intl, json
 
       - name: Install composer dependencies
-        run: composer install --ignore-platform-reqs --no-interaction
+        run: |
+          # The distribution includes a vendor tree that differs from composer.lock.
+          rm -rf vendor
+          composer install --ignore-platform-reqs --no-interaction
 
       - name: Migrate and seed the database
         run: |

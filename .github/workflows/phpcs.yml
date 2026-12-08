@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - master
+      - dist
+  pull_request:
+    branches:
+      - master
+      - dist
   workflow_dispatch:
 
 jobs:

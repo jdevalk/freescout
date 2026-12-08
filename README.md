@@ -1,4 +1,4 @@
-# Free Self-Hosted Zendesk & Help Scout Alternative
+# FreeScout
 
 <div align="center">
 
@@ -6,9 +6,9 @@
 
 </div>
 
-**FreeScout** is the super lightweight and powerful free open source help desk and shared inbox built with PHP (Laravel framework). Now you can enjoy free Zendesk & Help Scout without giving up privacy or locking yourself into a service you don't control. FreeScout is multichannel — it centralizes all customer conversations from various channels in one place. FreeScout has been developed from scratch and does not use any copyrighted Help Scout or Zendesk materials.
+FreeScout is a free, open-source help desk and shared inbox. Host it on your own server so your team can manage customer conversations in one place.
 
-If you want to support the project feel free to **star this repository**. It helps to increase the visibility of the project and let people know that it is valuable. Thanks for your support!
+[![License: AGPL v3](https://img.shields.io/badge/license-AGPL%20v3-blue.svg)](LICENSE)
 
 ![FreeScout](https://freescout-helpdesk.github.io/img/screenshots/screenshot.png)
 
@@ -17,13 +17,14 @@ If you want to support the project feel free to **star this repository**. It hel
    * [Features](#features)
    * [Mobile Apps](#mobile-apps)
    * [Requirements](#requirements)
-   * [Installation](#installation)
+   * [Quick start](#quick-start)
    * [Images & One-Click Installs](#images--one-click-installs)
    * [Modules](#modules)
    * [Tools & Integrations](#tools--integrations)
    * [News & Updates](#news--updates)
    * [Contributing](#contributing)
    * [Screenshots](#screenshots)
+   * [License](#license)
 
 ## Demo
 
@@ -77,9 +78,13 @@ FreeScout is a pure PHP/MySQL application, so it can be easily deployed even on 
 
 There are no minimum system requirements (CPU / RAM) – FreeScout will run on any system.
 
-## Installation
+<a name="installation"></a>
 
-[Installation Guide](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide)
+## Quick start
+
+1. Prepare a server and database, then download FreeScout. Follow the [installation guide](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide) or choose a packaged install below.
+2. Open FreeScout in your browser and follow the web installer. Create your admin account and set up the scheduled task from the installation guide.
+3. Create a mailbox, connect its incoming and outgoing email, then send a test message and reply from FreeScout.
 
 ## Images & One-Click Installs
 
@@ -112,6 +117,8 @@ Don't miss news, updates and new modules!
 [Email Newsletter](https://freescout.net/subscribe/) | [Facebook](https://freescout.net/facebook/) | [Twitter](https://freescout.net/twitter/) | [YouTube](https://freescout.net/youtube/) | [Telegram](https://freescout.net/telegram/) | [RSS](https://freescout.net/feed/)
 
 ## Contributing
+
+See the [contributor guide](CONTRIBUTING.md) for development and testing and [support](SUPPORT.md) for help or reporting a problem.
 
 * [Support the project by leaving a feedback](https://github.com/freescout-help-desk/freescout/issues/288)
 * [Development Guide](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide)
@@ -148,3 +155,7 @@ Web installer:
 Login page:
 
 ![Login page](https://freescout-helpdesk.github.io/img/screenshots/freescout-login.png)
+
+## License
+
+FreeScout is licensed under the [GNU Affero General Public License v3.0](LICENSE).
